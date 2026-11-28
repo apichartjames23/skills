@@ -1,0 +1,18 @@
+module,channels,signals,note
+AAI141,16,AI:1-16,Analog input 4-20 mA (non-isolated)
+AAI143,16,AI:1-16,Analog input 4-20 mA (isolated)
+AAI135,8,AI:1-8,Analog input 4-20 mA (isolated channels)
+AAI841,16,AI:1-8;AO:9-16,8 analog in + 8 analog out (4-20 mA)
+AAB841,16,AI:1-8;AO:9-16,8 analog in (1-5 V / 4-20 mA) + 8 analog out
+AAI543,16,AO:1-16,Analog output 4-20 mA (isolated)
+AAV144,16,AI:1-16,Analog input 1-5 V
+AAV544,16,AO:1-16,Analog output voltage
+AAT141,16,TC:1-16,Thermocouple / mV input
+AAT145,16,TC:1-16,Thermocouple / mV input (isolated channels)
+AAR181,12,RTD:1-12,RTD input
+AAR145,16,RTD:1-16,RTD / potentiometer input (isolated channels)
+AAP135,8,PI:1-8,Pulse input
+ADV151,32,DI:1-32,Digital input 24 V DC
+ADV161,64,DI:1-64,Digital input 24 V DC (high density)
+ADV551,32,DO:1-32,Digital output 24 V DC
+ADV561,64,DO:1-64,Digital output 24 V DC (high density)

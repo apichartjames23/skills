@@ -1,0 +1,5 @@
+Tag,Description,Station,IO Address,Card Type,Signal,LRV,URV,Unit
+FT-1101,Feed flow,FCS0101,%Z011101,AAI141,AI,0,250,m3/h
+FV-1101,Feed valve,FCS0101,%Z012101,AAI543,AO,0,100,%
+TT-1201,Reactor temp,FCS0101,%Z013101,AAR145,RTD,0,200,degC
+XS-1401,Pump run,FCS0101,%Z014101,ADV151,DI,,,
