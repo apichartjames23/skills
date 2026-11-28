@@ -68,6 +68,15 @@
       "skills": [
         "./skills/discernment-nudge"
       ]
+    },
+    {
+      "name": "instrument-skills",
+      "description": "Instrument & control engineering skills: DCS (Yokogawa CENTUM VP) loop/tag cross-check against JB wiring and instrument ranges",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/dcs-loop-check"
+      ]
     }
   ]
 }
